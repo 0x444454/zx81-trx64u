@@ -1,12 +1,21 @@
 # Build and test
 
-**v0.1.4 patch 06 (includes patches 01–05):** extract over the existing
-checkout and run the outer `./build.sh` wrapper. Fresh FPGA synthesis is
-required (mailbox revision 0x85) for the ZX80 keyboard overlay. Do not
-use a pre-patch-06 bitstream or checkpoint. Packaging still prepares a private
-hash-checked SDK build copy; the original SDK is untouched.
+This guide uses the native toolchain on Ubuntu or WSL.
+Vivado 2024.1 and a RV32/Newlib toolchain are required for a full build and package.  
+Adjust the paths below to match your installation:
 
-From the project root (Ubuntu or WSL):
+```bash
+export VIVADO_BIN="$HOME/Xilinx/Vivado/2024.1/bin/vivado"
+export PATH="$HOME/opt/trx64-toolchain/bin:$PATH"
+```
+
+The toolchain must provide `riscv32-unknown-elf-g++`. Native packaging is the
+default (`ZX81_PACK_DOCKER=0`); Docker is optional. The pinned SDK is fetched
+on first use, which requires internet access.
+
+## Check and build
+
+From the `sources/` directory:
 
 ```bash
 python3 tools/trx64cfg.py check
@@ -15,29 +24,56 @@ python3 tests/check_zx81.py
 ./cores/zx81/build.sh --synth-only
 ```
 
-The last command requires native Vivado 2024.1. Set VIVADO_BIN if needed.
-First inspect build/zx81/runs/run-*/utilization_synth.rpt for LUT/BRAM fit.
-If synthesis succeeded and HDL/configuration has not changed:
+Inspect `build/zx81/runs/run-*/utilization_synth.rpt` for LUT and BRAM fit.
+If synthesis succeeded and the HDL and configuration have not changed, resume
+and package:
 
 ```bash
 ./cores/zx81/build.sh --resume --pack
 ```
 
-Or launch a clean full build:
+Alternatively, run a fresh full build and package:
 
 ```bash
 ./cores/zx81/build.sh --pack
 ```
 
-The pack script uses the pinned SDK 0.6.3 from Jondalar/TRX64U MultiCore.
-For the existing native toolchain, use `ZX81_PACK_DOCKER=0`; the outer
-project's build.sh wrapper already sets it and the toolchain PATH.
-Internet access is required on first SDK fetch. The optional Docker workflow
-remains available but is not required on the native setup.
+Do not resume a checkpoint after changing HDL. The v0.1.4 patch 06 ZX80
+keyboard overlay requires a fresh FPGA build with mailbox revision `0x85`;
+do not use an earlier bitstream or checkpoint. No machine ROM is needed to
+synthesize the hardware.
 
-For v0.1.4, unzip the archive from the outer zx81-trx64u directory and run
-`./build.sh`. Fresh synthesis is mandatory: the FPGA mailbox has changed
-to revision 0x85 in patch 06. Do not use the earlier bitstream or a checkpoint.
+## Package an existing bitstream
 
-No GitHub credentials or remote writes are needed. Do not resume a checkpoint
-after changing HDL. No machine ROM is needed to synthesize the hardware.
+For application-only changes, reuse the matching full bitstream from a
+successful build. Vivado does not need to run again. From the repository root:
+
+```bash
+./sources/cores/zx81/pack.sh sources/build/zx81/runs/run-XXXXXXXX/zx81.bit
+```
+
+Replace `run-XXXXXXXX` with the actual build directory. The packer writes
+`zx81.cor` beside the bitstream and copies it to `sources/release/zx81.cor`.
+A full build with `--pack` also runs the packer.
+
+To update the repository's root release folder:
+
+```bash
+mkdir -p release
+cp sources/release/zx81.cor release/zx81.cor
+```
+
+The SDK application build is incremental. If source files were extracted from
+an archive with old timestamps, remove the generated application directory
+before running the pack command:
+
+```bash
+rm -rf sources/build/zx81/app
+```
+
+After FPGA RTL or interface changes, perform a fresh FPGA build and use its
+matching bitstream. Do not mix incompatible application and FPGA revisions.
+
+Packaging prepares a private, hash-checked SDK build copy and leaves the
+original SDK untouched. Neither a build nor packaging requires GitHub
+credentials or writes to a remote repository.
