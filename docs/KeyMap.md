@@ -4,7 +4,7 @@ This table describes the ZX80/ZX81 to C64 keyboard mapping.
 The mappings are physical key translations; the resulting character or BASIC keyword depends on the ZX81 cursor mode.  
 The original machine has BASIC keywords printed on each key. The FPGA can't magically print on keys (yet ;-), so also use this image as reference:
 
-![zx81 keyboard](../media/zx81_keyboard.svg)
+![zx81 keyboard](../media/ZX81_keyboard.svg)
 
 
 **IMPORTANT:** **``C=``** means the Commodore key, and it acts as the ZX81's **``SHIFT``** key.  
