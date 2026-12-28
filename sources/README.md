@@ -1,11 +1,8 @@
 # ZX80/ZX81 for TRX64U MultiCore
 
-**Development candidate**. v0.1.2 built successfully and ZX81 Inject and run,
-CHROMA81 native colour and PSG audio were tested by the user on hardware.
-v0.1.4 patch 06 changes both RTL and the application (mailbox revision 0x85).
-A fresh FPGA synthesis and package are required. Board validation is pending.
-One core, two selectable Sinclair models. Based on the combined MiSTer ZX80/ZX81
-machine at commit `9b24af6d924f9032ddd4a7dee9cd52ba97d41bd2`.
+**Beta**
+
+Based on the combined MiSTer ZX80/ZX81 machine at commit `9b24af6d924f9032ddd4a7dee9cd52ba97d41bd2`.
 
 Target: C64 Ultimate, Artix-7 XC7A50T-FGG484-1, TRX64U MultiCore layer2 contract v2.
 
