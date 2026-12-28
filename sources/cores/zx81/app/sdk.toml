@@ -1,0 +1,27 @@
+[app]
+name = "zx81"
+toml_a = "gateware.toml"
+base_toml_a = "host.toml"
+base_blocks = ["cart_regs", "icap_id", "icap_data", "icap_enable", "icap_count", "partition", "audio_master"]
+
+[sizes]
+ops = 200
+states = 160
+report_bytes = 16384
+
+[[library]]
+name = "pad"
+sources = ["pad.cc", "hidpad.cc", "pad_ops.cc", "padwiz.cc", "xinput.cc", "usb_xinput.cc", "pad_exports.cc", "pad_board.cc"]
+headers = ["pad.h", "hidpad.h", "xinput.h", "usb_xinput.h", "pad_api.h"]
+exports = [{ name = "pad", major = 1, table = "pad_table" }]
+init = "pad_lib_init"
+core = "pad_lib_core"
+
+[[library]]
+name = "zx81"
+sources = ["zx81.cc"]
+headers = ["program_image.h", "media_reader.h", "tzx_image.h", "sidecar_xml.h"]
+register = "zx81_register"
+exports = [{ name = "corehooks", major = 1 }]
+heap_keep = 0
+heap_peak = 600000

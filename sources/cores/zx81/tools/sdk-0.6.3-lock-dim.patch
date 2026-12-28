@@ -1,0 +1,216 @@
+--- a/base/src/coreapp/src/menuctl.cc
++++ b/base/src/coreapp/src/menuctl.cc
+@@ -158,6 +158,24 @@
+ void MenuCtl::build_tree()
+ {
+     menu_build_for(c_, &tree_, page_cond, const_cast<CoreCtx *>(c_));
++    // ZX80/ZX81: read the same Settings value as the Model row.  Do not
++    // depend on a library callback or the live FPGA model (reset may be pending).
++    if (!memcmp(c_->desc->id, "ZX81", 4)) {
++        const int ix = c_->settings ? c_->settings->find("Model") : -1;
++        const char *model = ix >= 0 ? c_->settings->label(ix) : 0;
++        if (!model || (strcmp(model, "ZX80") && strcmp(model, "ZX81")))
++            model = "ZX80/ZX81";
++        for (int a = 0; a < tree_.nareas; a++) {
++            MenuArea &area = tree_.a[a];
++            if (strcmp(area.key, "F5")) continue;
++            area.name = model;
++            for (int b = 0; b < area.ntabs; b++) {
++                MenuTab &tab = area.tabs[b];
++                if (tab.id && !strcmp(tab.id, "settings")) tab.name = model;
++            }
++            break;
++        }
++    }
+     // T228 DC1: a node's `hide` ("not shown while the state has a value") holds in a flat list too. A screen reads it at every draw (item()); a list's
+     // rows are fixed, so the row is taken out here, when the menu is built (at start and once the libraries are loaded)
+     for (int a = 0; a < tree_.nareas; a++) {
+@@ -193,6 +211,11 @@
+ uint32_t MenuCtl::show_sig() const
+ {
+     uint32_t h = 2166136261u;
++    // Model is itself a title dependency, independent of show_state.
++    if (!memcmp(c_->desc->id, "ZX81", 4)) {
++        const int ix = c_->settings ? c_->settings->find("Model") : -1;
++        h = (h ^ (ix >= 0 ? (uint32_t)c_->settings->value(ix) + 1u : 0u)) * 16777619u;
++    }
+     for (int i = 0; i < c_->desc->nsettings; i++) {
+         if (c_->desc->settings[i].show_state) {
+             h = (h ^ (setting_off(c_, i) ? 1u : 2u)) * 16777619u;
+@@ -1192,6 +1215,7 @@
+             break;
+         }
+         if (const char *lk = setting_lock(s)) {                          // T228 R21 (FW ConfigItem override): the state's text stands in place of the value
++            *active = false;
+             snprintf(right, rn, "%s", lk);
+             break;
+         }
+@@ -4661,6 +4685,8 @@
+     case EK_SETTING: {
+         const Setting &s = c_->desc->settings[e.index];
+         it->kind = IK_SETTING;
++        it->enabled = active;
++        it->dim = !active;
+         snprintf(it->sub, sizeof(it->sub), "%s", sub);
+         snprintf(it->value, sizeof(it->value), "%s", right);
+         it->reset = row_reset(i);
+--- a/base/src/coreapp/src/video.cc
++++ b/base/src/coreapp/src/video.cc
+@@ -7,6 +7,43 @@
+ 
+ #define DDR_WINDOW_BYTES 0x1000000u
+ 
++// ZX80/ZX81-only SDK overlay. The FPGA always writes the 320x240 RGB565
++// raster, including borders. Integer retains it. Fit and Fill instead read
++// the nominal 256x192 active area, keeping the original DDR row stride.
++// Capture already compensates for the different 50/60 Hz vertical blanking.
++// The two offsets are the nominal centred window; tune on real hardware if
++// the Sinclair video timing places the display differently.
++static const uint32_t ZX81_CROP_X = 32, ZX81_CROP_Y = 24;
++static const uint32_t ZX81_ACTIVE_W = 256, ZX81_ACTIVE_H = 192;
++
++static bool zx81_raster(const VideoDesc &d)
++{
++    return d.w == 320 && d.h == 240 && !d.pxfmt && d.pixel_bytes() == 2 &&
++           d.reg_latest == 0xC0 && d.reg_seq == 0xC1;
++}
++
++struct Zx81View {
++    uint32_t sw, sh;   // full source span for the selected scale mode
++    uint32_t w, h;     // top-left view within that span
++    uint32_t offset;   // offset in the original full-raster DDR buffer
++};
++
++static Zx81View zx81_view(const VideoDesc &d, bool gw, int scale_mode,
++                         uint32_t vw, uint32_t vh)
++{
++    Zx81View v = {d.w, d.h, vw, vh, 0};
++    if (gw && zx81_raster(d) && (scale_mode == VID_SCALE_FIT || scale_mode == VID_SCALE_FILL)) {
++        v.sw = ZX81_ACTIVE_W;
++        v.sh = ZX81_ACTIVE_H;
++        if (v.w > v.sw) v.w = v.sw;
++        if (v.h > v.sh) v.h = v.sh;
++        // PX_FRONT/BACK require 16-byte aligned addresses. 32 RGB565 pixels
++        // and any whole 640-byte row both meet that constraint.
++        v.offset = ZX81_CROP_Y * d.stride_bytes() + ZX81_CROP_X * d.pixel_bytes();
++    }
++    return v;
++}
++
+ void Video::write_set(bool on)
+ {
+     if (own_picture()) {                           // nothing of ours to put on the layer: it is off, the core's picture is not on it
+@@ -16,16 +53,22 @@
+     }
+     px_->w32(PX_CTRL, ctrl(false));       // never change the geometry under a shown layer
+     px_->w32(PX_KEY, 0);
++    const Zx81View v = zx81_view(d_, gw_, scale_mode_, vw_, vh_);
+     if (!d_.pxfmt) {
+-        px_->w32(PX_FRONT, front_);                // a capture is shown from the gateware's own slots (format 3): no buffer to name
+-    }
+-    px_->w32(PX_SIZE, (vh_ << 16) | vw_);
+-    px_->w32(PX_STRIDE, d_.stride_bytes());      // the rows are still the picture's
+-    int32_t px = d_.x0 + (int32_t)((d_.w - vw_) / 2) * d_.scale, py = d_.y0 + (int32_t)((d_.h - vh_) / 2) * d_.scale;
++        px_->w32(PX_FRONT, front_ + v.offset);     // a capture is shown from the gateware's own slots (format 3): no buffer to name
++        if (gw_ && zx81_raster(d_)) {
++            // A pending flip must not restore an address with the old crop
++            // offset (or a menu buffer) after switching modes.
++            px_->w32(PX_BACK, front_ + v.offset);
++        }
++    }
++    px_->w32(PX_SIZE, (v.h << 16) | v.w);
++    px_->w32(PX_STRIDE, d_.stride_bytes());       // always the original raster's stride
++    int32_t px = d_.x0 + (int32_t)((v.sw - v.w) / 2) * d_.scale, py = d_.y0 + (int32_t)((v.sh - v.h) / 2) * d_.scale;
+     if (gw_) {                                     // any output size: the shown part of the picture keeps the ratio of the whole one
+-        px = d_.x0 + (int32_t)((d_.w - vw_) / 2 * ow_ / d_.w);
+-        py = d_.y0 + (int32_t)((d_.h - vh_) / 2 * oh_ / d_.h);
+-        px_->w32(PX_OSIZE, ((vh_ * oh_ / d_.h) << 16) | (vw_ * ow_ / d_.w));
++        px = d_.x0 + (int32_t)((v.sw - v.w) / 2 * ow_ / v.sw);
++        py = d_.y0 + (int32_t)((v.sh - v.h) / 2 * oh_ / v.sh);
++        px_->w32(PX_OSIZE, ((v.h * oh_ / v.sh) << 16) | (v.w * ow_ / v.sw));
+     }
+     px_->w32(PX_POS, ((uint32_t)(py & 0xFFFF) << 16) | (uint32_t)(px & 0xFFFF));
+     px_->w32(PX_GALPHA, 255);
+@@ -111,9 +154,20 @@
+     if (!gw_ || m < 0 || m >= VID_SCALE_COUNT || m == scale_mode_) {
+         return;
+     }
++    const bool old_crop = zx81_view(d_, gw_, scale_mode_, vw_, vh_).offset != 0;
+     scale_mode_ = m;
++    const bool new_crop = zx81_view(d_, gw_, scale_mode_, vw_, vh_).offset != 0;
++    const uint32_t old_w = ow_, old_h = oh_;
++    const int32_t old_x = d_.x0, old_y = d_.y0;
+     if (mode_ >= 0) {
+         set_mode(mode_, sys_);
++        // Integer and Fit can have identical output dimensions, for example
++        // at 640x480. The source base/size still need refreshing if crop
++        // changes. set_mode() already rewrites when the output rect changes.
++        if (old_crop != new_crop && on_ && old_w == ow_ && old_h == oh_ &&
++            old_x == d_.x0 && old_y == d_.y0) {
++            write_set(true);
++        }
+     }
+ }
+ 
+@@ -249,7 +303,8 @@
+     if (gw_) {
+         int ow = 0, oh = 0, x0 = 0, y0 = 0;
+         alt_height(sys);
+-        video_layout_aspect((int)d_.w, (int)d_.h, d_.aspect_x, d_.aspect_y, hdmi, sys, scale_mode_, bias_x_, bias_y_, &ow, &oh, &x0, &y0);   // T272: per axis for a pixel that is not square
++        const Zx81View v = zx81_view(d_, gw_, scale_mode_, vw_, vh_);
++        video_layout_aspect((int)v.sw, (int)v.sh, d_.aspect_x, d_.aspect_y, hdmi, sys, scale_mode_, bias_x_, bias_y_, &ow, &oh, &x0, &y0);   // T272: per axis for a pixel that is not square
+         bool moved = (uint32_t)ow != ow_ || (uint32_t)oh != oh_ || x0 != d_.x0 || y0 != d_.y0;
+         ow_ = (uint32_t)ow;
+         oh_ = (uint32_t)oh;
+@@ -344,7 +399,8 @@
+     }
+     front_ = d_.fb_base + (uint32_t)(l & 3) * d_.fb_stride;
+     if (on_) {
+-        px_->w32(PX_BACK, front_);
++        const Zx81View v = zx81_view(d_, gw_, scale_mode_, vw_, vh_);
++        px_->w32(PX_BACK, front_ + v.offset);
+     }
+     return true;
+ }
+@@ -399,10 +455,11 @@
+     } else if (!ready_ || !vw_ || !vh_ || !d_.w || !d_.h) {
+         return false;
+     } else if (gw_) {
+-        ox = d_.x0 + (int32_t)((d_.w - vw_) / 2 * ow_ / d_.w);
+-        oy = d_.y0 + (int32_t)((d_.h - vh_) / 2 * oh_ / d_.h);
+-        ow = (int)(vw_ * ow_ / d_.w);
+-        oh = (int)(vh_ * oh_ / d_.h);
++        const Zx81View v = zx81_view(d_, gw_, scale_mode_, vw_, vh_);
++        ox = d_.x0 + (int32_t)((v.sw - v.w) / 2 * ow_ / v.sw);
++        oy = d_.y0 + (int32_t)((v.sh - v.h) / 2 * oh_ / v.sh);
++        ow = (int)(v.w * ow_ / v.sw);
++        oh = (int)(v.h * oh_ / v.sh);
+     } else {
+         const int s = d_.scale ? d_.scale : 1;
+         ox = d_.x0 + (int32_t)((d_.w - vw_) / 2) * s;
+@@ -504,20 +561,21 @@
+         return false;
+     }
+     const uint32_t pb = d_.pixel_bytes();
+-    if (!ready_ || !front_ || !vw_ || !vh_ || d_.pxfmt == 3 || !io_ || vw_ * pb > 8192) {
++    const Zx81View v = zx81_view(d_, gw_, scale_mode_, vw_, vh_);
++    if (!ready_ || !front_ || !v.w || !v.h || d_.pxfmt == 3 || !io_ || v.w * pb > 8192) {
+         return false;
+     }
+     static uint8_t line[8192];
+     uint32_t last = 0xFFFFFFFFu;
+-    grab_columns(w, ox, fw, (int)vw_);
++    grab_columns(w, ox, fw, (int)v.w);
+     for (int y = 0; y < h; y++) {
+-        const uint32_t sy = (uint32_t)(oy + y) * vh_ / (uint32_t)fh;
++        const uint32_t sy = (uint32_t)(oy + y) * v.h / (uint32_t)fh;
+         uint16_t *row = dst + (size_t)y * stride;
+         if (sy == last) {
+             memcpy(row, row - stride, (size_t)w * 2);       // the same source line as the row above (y > 0 here: last starts at an impossible value): the same pixels
+             continue;
+         }
+-        io_->ddr_abs_read(front_ + sy * d_.w * pb, line, vw_ * pb);
++        io_->ddr_abs_read(front_ + v.offset + sy * d_.stride_bytes(), line, v.w * pb);
+         last = sy;
+         if (pb == 2) {
+             for (int x = 0; x < w; x++) {

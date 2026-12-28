@@ -1,0 +1,289 @@
+toml_a = "gateware.toml"
+[core]
+id = "ZX81"
+name = "ZX80/ZX81"
+title = "Sinclair ZX80/ZX81"
+short_title = "ZX80/ZX81"
+folder = "zx81"
+store = "ZX80/ZX81 Settings"
+min_contract = 1
+reset_ms = 20
+hooks = "zx81"
+caps = []
+service_op = "pad.poll"
+service_period_ms = 10
+
+[video]
+w = 320
+h = 240
+scale = 3
+x0 = 480
+y0 = 180
+fb_base = "video.fb_base.reset"
+fb_stride = "video.fb_stride.reset"
+nbuf = 4
+reg_latest = "video.fb_latest"
+reg_seq = "video.frame_seq"
+reg_fb_base = "video.fb_base"
+reg_fb_stride = "video.fb_stride"
+
+[freeze]
+reg_status = "machine.status"
+mask = 0x02
+timeout_ms = 200
+
+[[core_setting]]
+key = "Model"
+values = ["ZX81", "ZX80"]
+default = 0
+when = "reset"
+reg_bind = { reg = "loader.config0", shift = 4, mask = 1 }
+
+[[core_setting]]
+key = "ZX81 ROM"
+label = "ROM"
+text = true
+default = "Default"
+maxlen = 63
+pick = "zx81.rom81_list"
+show_state = "zx81.model81"
+apply = "settings.noop"
+
+[[core_setting]]
+key = "ZX80 ROM"
+label = "ROM"
+text = true
+default = "Default"
+maxlen = 63
+pick = "zx81.rom80_list"
+show_state = "zx81.model80"
+apply = "settings.noop"
+
+[[core_setting]]
+key = "Main RAM"
+values = ["16 KB", "32 KB", "48 KB", "1 KB"]
+default = 0
+when = "reset"
+reg_bind = { reg = "loader.config1", shift = 2, mask = 3 }
+
+[[core_setting]]
+key = "Video frequency"
+values = ["50 Hz", "60 Hz"]
+default = 0
+when = "reset"
+reg_bind = { reg = "loader.config0", shift = 6, mask = 1 }
+
+[[core_setting]]
+key = "Low RAM"
+values = ["Off", "8 KB"]
+default = 0
+when = "reset"
+apply = "zx81.low_ram"
+
+[[core_setting]]
+key = "CHR$128/UDG"
+lock_state = "zx81.udg_lock"
+values = ["128 chars", "64 chars", "Disabled"]
+default = 0
+when = "reset"
+reg_bind = { reg = "loader.config1", shift = 6, mask = 3 }
+
+[[core_setting]]
+key = "Slow mode speed"
+values = ["Original", "NoWait", "x2", "x8"]
+default = 0
+when = "live"
+apply = "zx81.slow_speed"
+
+[[core_setting]]
+key = "CHROMA81"
+show_state = "zx81.model81"
+values = ["Off", "On"]
+default = 0
+when = "live"
+apply = "zx81.chroma81"
+
+[[core_setting]]
+key = "CHROMA80"
+show_state = "zx81.model80"
+values = ["Off", "On"]
+default = 0
+when = "live"
+apply = "zx81.chroma80"
+
+[[core_setting]]
+key = "QS CHRS"
+label = "Quicksilva Character Board"
+lock_state = "zx81.qs_lock"
+values = ["Enabled", "Disabled"]
+default = 0
+when = "reset"
+apply = "zx81.qs"
+
+[[core_setting]]
+key = "Black border"
+values = ["Off", "On"]
+default = 0
+when = "live"
+reg_bind = { reg = "loader.config0", shift = 5, mask = 1 }
+
+[[core_setting]]
+key = "Inverse video"
+values = ["Off", "On"]
+default = 0
+when = "live"
+reg_bind = { reg = "loader.config0", shift = 7, mask = 1 }
+
+[[core_setting]]
+key = "Joystick"
+label = "Joystick mapping"
+group = "input"
+values = ["Cursor", "Sinclair 1", "ZX81"]
+default = 0
+when = "live"
+reg_bind = { reg = "loader.config1", shift = 0, mask = 3 }
+
+[[core_setting]]
+key = "Joystick ports"
+group = "input"
+values = ["Normal", "Swapped"]
+default = 0
+when = "live"
+apply = "zx81.swap"
+
+[[core_setting]]
+key = "Pad map"
+group = "input"
+values = ["Default", "Custom"]
+default = 0
+when = "live"
+apply = "pad.set_map"
+
+[[task]]
+label = "Map buttons, pad 1"
+group = "input"
+op = "menu.pad_map_1"
+
+[[task]]
+label = "Map buttons, pad 2"
+group = "input"
+op = "menu.pad_map_2"
+
+[[core_setting]]
+key = "Stereo mix"
+group = "audio"
+values = ["None", "25%", "50%", "100% (Mono)"]
+default = 3
+when = "live"
+reg_bind = { reg = "loader.config0", shift = 2, mask = 3 }
+
+[pad]
+output = "registers"
+regs = ["loader.pad1", "loader.pad2"]
+buttons = ["Up", "Down", "Left", "Right", "Fire"]
+default = ["up", "down", "left", "right", "face_bottom"]
+
+[[task]]
+label = "Reset (Hard)"
+op = "machine.cold_reset"
+closes_menu = true
+
+[[node]]
+anchor = "F5/settings"
+kind = "op"
+label = "Boot status"
+op = "zx81.diagnostics"
+
+[[filetype]]
+ext = ".o"
+  [[filetype.action]]
+  label = "Inject and run"
+  op = "zx81.run_o"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+  [[filetype.action]]
+  label = "Mount as tape"
+  op = "zx81.load_o"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+
+[[filetype]]
+ext = ".80"
+  [[filetype.action]]
+  label = "Inject and run"
+  op = "zx81.run_o"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+  [[filetype.action]]
+  label = "Mount as tape"
+  op = "zx81.load_o"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+
+[[filetype]]
+ext = ".p"
+  [[filetype.action]]
+  label = "Inject and run"
+  op = "zx81.run_p"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+  [[filetype.action]]
+  label = "Mount as tape"
+  op = "zx81.load_p"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+
+[[filetype]]
+ext = ".81"
+  [[filetype.action]]
+  label = "Inject and run"
+  op = "zx81.run_p"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+  [[filetype.action]]
+  label = "Mount as tape"
+  op = "zx81.load_p"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+
+[[filetype]]
+ext = ".p81"
+  [[filetype.action]]
+  label = "Inject and run"
+  op = "zx81.run_p"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+  [[filetype.action]]
+  label = "Mount as tape"
+  op = "zx81.load_p"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+
+[[filetype]]
+ext = ".tzx"
+  [[filetype.action]]
+  label = "Inject and run"
+  op = "zx81.run_tzx"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+  [[filetype.action]]
+  label = "Mount as tape"
+  op = "zx81.load_tzx"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+
+[[filetype]]
+ext = ".col"
+  [[filetype.action]]
+  label = "Load CHROMA81 colors"
+  op = "zx81.load_col"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
+
+[[filetype]]
+ext = ".chr"
+  [[filetype.action]]
+  label = "Load Quicksilva characters"
+  op = "zx81.load_chr"
+  bind = [{arg = "path", file = true}]
+  closes_menu = true
