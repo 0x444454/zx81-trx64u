@@ -1,0 +1,934 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="620" viewBox="0 0 1700 620" role="img" aria-labelledby="title description">
+<title id="title">ZX81 keyboard</title>
+<desc id="description">ZX81 keyboard reference: black panel, pale keys, red shifted functions, and pixel graphics from the supplied ZX81 ROM.</desc>
+<rect width="1700" height="620" rx="20" fill="#101114" />
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+<g id="key-0-0" aria-label="1">
+<rect x="44" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="168" y="65.0" text-anchor="end" fill="#df2727" font-size="28.125">EDIT</text>
+<text x="56" y="109" fill="#111111" font-size="45.9375">1</text>
+<g id="glyph-0-0" shape-rendering="crispEdges"><rect x="138" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="138" y="91" width="3" height="3" fill="#111111" />
+<rect x="141" y="91" width="3" height="3" fill="#111111" />
+<rect x="144" y="91" width="3" height="3" fill="#111111" />
+<rect x="147" y="91" width="3" height="3" fill="#111111" />
+<rect x="138" y="94" width="3" height="3" fill="#111111" />
+<rect x="141" y="94" width="3" height="3" fill="#111111" />
+<rect x="144" y="94" width="3" height="3" fill="#111111" />
+<rect x="147" y="94" width="3" height="3" fill="#111111" />
+<rect x="138" y="97" width="3" height="3" fill="#111111" />
+<rect x="141" y="97" width="3" height="3" fill="#111111" />
+<rect x="144" y="97" width="3" height="3" fill="#111111" />
+<rect x="147" y="97" width="3" height="3" fill="#111111" />
+<rect x="138" y="100" width="3" height="3" fill="#111111" />
+<rect x="141" y="100" width="3" height="3" fill="#111111" />
+<rect x="144" y="100" width="3" height="3" fill="#111111" />
+<rect x="147" y="100" width="3" height="3" fill="#111111" />
+<rect x="138" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-0-1" aria-label="2">
+<rect x="197" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="321" y="65.0" text-anchor="end" fill="#df2727" font-size="28.125">AND</text>
+<text x="209" y="109" fill="#111111" font-size="45.9375">2</text>
+<g id="glyph-0-1" shape-rendering="crispEdges"><rect x="291" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="303" y="91" width="3" height="3" fill="#111111" />
+<rect x="306" y="91" width="3" height="3" fill="#111111" />
+<rect x="309" y="91" width="3" height="3" fill="#111111" />
+<rect x="312" y="91" width="3" height="3" fill="#111111" />
+<rect x="303" y="94" width="3" height="3" fill="#111111" />
+<rect x="306" y="94" width="3" height="3" fill="#111111" />
+<rect x="309" y="94" width="3" height="3" fill="#111111" />
+<rect x="312" y="94" width="3" height="3" fill="#111111" />
+<rect x="303" y="97" width="3" height="3" fill="#111111" />
+<rect x="306" y="97" width="3" height="3" fill="#111111" />
+<rect x="309" y="97" width="3" height="3" fill="#111111" />
+<rect x="312" y="97" width="3" height="3" fill="#111111" />
+<rect x="303" y="100" width="3" height="3" fill="#111111" />
+<rect x="306" y="100" width="3" height="3" fill="#111111" />
+<rect x="309" y="100" width="3" height="3" fill="#111111" />
+<rect x="312" y="100" width="3" height="3" fill="#111111" />
+<rect x="291" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-0-2" aria-label="3">
+<rect x="350" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="474" y="65.0" text-anchor="end" fill="#df2727" font-size="28.125">THEN</text>
+<text x="362" y="109" fill="#111111" font-size="45.9375">3</text>
+<g id="glyph-0-2" shape-rendering="crispEdges"><rect x="444" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="456" y="103" width="3" height="3" fill="#111111" />
+<rect x="459" y="103" width="3" height="3" fill="#111111" />
+<rect x="462" y="103" width="3" height="3" fill="#111111" />
+<rect x="465" y="103" width="3" height="3" fill="#111111" />
+<rect x="456" y="106" width="3" height="3" fill="#111111" />
+<rect x="459" y="106" width="3" height="3" fill="#111111" />
+<rect x="462" y="106" width="3" height="3" fill="#111111" />
+<rect x="465" y="106" width="3" height="3" fill="#111111" />
+<rect x="456" y="109" width="3" height="3" fill="#111111" />
+<rect x="459" y="109" width="3" height="3" fill="#111111" />
+<rect x="462" y="109" width="3" height="3" fill="#111111" />
+<rect x="465" y="109" width="3" height="3" fill="#111111" />
+<rect x="456" y="112" width="3" height="3" fill="#111111" />
+<rect x="459" y="112" width="3" height="3" fill="#111111" />
+<rect x="462" y="112" width="3" height="3" fill="#111111" />
+<rect x="465" y="112" width="3" height="3" fill="#111111" />
+<rect x="444" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-0-3" aria-label="4">
+<rect x="503" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="627" y="65.0" text-anchor="end" fill="#df2727" font-size="28.125">TO</text>
+<text x="515" y="109" fill="#111111" font-size="45.9375">4</text>
+<g id="glyph-0-3" shape-rendering="crispEdges"><rect x="597" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="597" y="103" width="3" height="3" fill="#111111" />
+<rect x="600" y="103" width="3" height="3" fill="#111111" />
+<rect x="603" y="103" width="3" height="3" fill="#111111" />
+<rect x="606" y="103" width="3" height="3" fill="#111111" />
+<rect x="597" y="106" width="3" height="3" fill="#111111" />
+<rect x="600" y="106" width="3" height="3" fill="#111111" />
+<rect x="603" y="106" width="3" height="3" fill="#111111" />
+<rect x="606" y="106" width="3" height="3" fill="#111111" />
+<rect x="597" y="109" width="3" height="3" fill="#111111" />
+<rect x="600" y="109" width="3" height="3" fill="#111111" />
+<rect x="603" y="109" width="3" height="3" fill="#111111" />
+<rect x="606" y="109" width="3" height="3" fill="#111111" />
+<rect x="597" y="112" width="3" height="3" fill="#111111" />
+<rect x="600" y="112" width="3" height="3" fill="#111111" />
+<rect x="603" y="112" width="3" height="3" fill="#111111" />
+<rect x="606" y="112" width="3" height="3" fill="#111111" />
+<rect x="597" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-0-4" aria-label="5">
+<rect x="656" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="668" y="109" fill="#111111" font-size="45.9375">5</text>
+<g id="glyph-0-4" shape-rendering="crispEdges"><rect x="750" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="750" y="91" width="3" height="3" fill="#111111" />
+<rect x="753" y="91" width="3" height="3" fill="#111111" />
+<rect x="756" y="91" width="3" height="3" fill="#111111" />
+<rect x="759" y="91" width="3" height="3" fill="#111111" />
+<rect x="750" y="94" width="3" height="3" fill="#111111" />
+<rect x="753" y="94" width="3" height="3" fill="#111111" />
+<rect x="756" y="94" width="3" height="3" fill="#111111" />
+<rect x="759" y="94" width="3" height="3" fill="#111111" />
+<rect x="750" y="97" width="3" height="3" fill="#111111" />
+<rect x="753" y="97" width="3" height="3" fill="#111111" />
+<rect x="756" y="97" width="3" height="3" fill="#111111" />
+<rect x="759" y="97" width="3" height="3" fill="#111111" />
+<rect x="750" y="100" width="3" height="3" fill="#111111" />
+<rect x="753" y="100" width="3" height="3" fill="#111111" />
+<rect x="756" y="100" width="3" height="3" fill="#111111" />
+<rect x="759" y="100" width="3" height="3" fill="#111111" />
+<rect x="750" y="103" width="3" height="3" fill="#111111" />
+<rect x="753" y="103" width="3" height="3" fill="#111111" />
+<rect x="756" y="103" width="3" height="3" fill="#111111" />
+<rect x="759" y="103" width="3" height="3" fill="#111111" />
+<rect x="750" y="106" width="3" height="3" fill="#111111" />
+<rect x="753" y="106" width="3" height="3" fill="#111111" />
+<rect x="756" y="106" width="3" height="3" fill="#111111" />
+<rect x="759" y="106" width="3" height="3" fill="#111111" />
+<rect x="750" y="109" width="3" height="3" fill="#111111" />
+<rect x="753" y="109" width="3" height="3" fill="#111111" />
+<rect x="756" y="109" width="3" height="3" fill="#111111" />
+<rect x="759" y="109" width="3" height="3" fill="#111111" />
+<rect x="750" y="112" width="3" height="3" fill="#111111" />
+<rect x="753" y="112" width="3" height="3" fill="#111111" />
+<rect x="756" y="112" width="3" height="3" fill="#111111" />
+<rect x="759" y="112" width="3" height="3" fill="#111111" />
+<rect x="750" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+<path d="M 22 4 L 5 15 L 22 26 L 22 20 L 37 20 L 37 10 L 22 10 Z" transform="translate(741, 44) scale(0.8)" fill="none" stroke="#df2727" stroke-width="2.5" stroke-linejoin="round" /></g>
+<g id="key-0-5" aria-label="6">
+<rect x="809" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="821" y="109" fill="#111111" font-size="45.9375">6</text>
+<g id="glyph-0-5" shape-rendering="crispEdges"><rect x="903" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="903" y="103" width="3" height="3" fill="#111111" />
+<rect x="906" y="103" width="3" height="3" fill="#111111" />
+<rect x="909" y="103" width="3" height="3" fill="#111111" />
+<rect x="912" y="103" width="3" height="3" fill="#111111" />
+<rect x="915" y="103" width="3" height="3" fill="#111111" />
+<rect x="918" y="103" width="3" height="3" fill="#111111" />
+<rect x="921" y="103" width="3" height="3" fill="#111111" />
+<rect x="924" y="103" width="3" height="3" fill="#111111" />
+<rect x="903" y="106" width="3" height="3" fill="#111111" />
+<rect x="906" y="106" width="3" height="3" fill="#111111" />
+<rect x="909" y="106" width="3" height="3" fill="#111111" />
+<rect x="912" y="106" width="3" height="3" fill="#111111" />
+<rect x="915" y="106" width="3" height="3" fill="#111111" />
+<rect x="918" y="106" width="3" height="3" fill="#111111" />
+<rect x="921" y="106" width="3" height="3" fill="#111111" />
+<rect x="924" y="106" width="3" height="3" fill="#111111" />
+<rect x="903" y="109" width="3" height="3" fill="#111111" />
+<rect x="906" y="109" width="3" height="3" fill="#111111" />
+<rect x="909" y="109" width="3" height="3" fill="#111111" />
+<rect x="912" y="109" width="3" height="3" fill="#111111" />
+<rect x="915" y="109" width="3" height="3" fill="#111111" />
+<rect x="918" y="109" width="3" height="3" fill="#111111" />
+<rect x="921" y="109" width="3" height="3" fill="#111111" />
+<rect x="924" y="109" width="3" height="3" fill="#111111" />
+<rect x="903" y="112" width="3" height="3" fill="#111111" />
+<rect x="906" y="112" width="3" height="3" fill="#111111" />
+<rect x="909" y="112" width="3" height="3" fill="#111111" />
+<rect x="912" y="112" width="3" height="3" fill="#111111" />
+<rect x="915" y="112" width="3" height="3" fill="#111111" />
+<rect x="918" y="112" width="3" height="3" fill="#111111" />
+<rect x="921" y="112" width="3" height="3" fill="#111111" />
+<rect x="924" y="112" width="3" height="3" fill="#111111" />
+<rect x="903" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+<path d="M 4 14 L 15 31 L 26 14 L 20 14 L 20 2 L 10 2 L 10 14 Z" transform="translate(894, 44) scale(0.8)" fill="none" stroke="#df2727" stroke-width="2.5" stroke-linejoin="round" /></g>
+<g id="key-0-6" aria-label="7">
+<rect x="962" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="974" y="109" fill="#111111" font-size="45.9375">7</text>
+<g id="glyph-0-6" shape-rendering="crispEdges"><rect x="1056" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="1056" y="91" width="3" height="3" fill="#111111" />
+<rect x="1059" y="91" width="3" height="3" fill="#111111" />
+<rect x="1062" y="91" width="3" height="3" fill="#111111" />
+<rect x="1065" y="91" width="3" height="3" fill="#111111" />
+<rect x="1068" y="91" width="3" height="3" fill="#111111" />
+<rect x="1071" y="91" width="3" height="3" fill="#111111" />
+<rect x="1074" y="91" width="3" height="3" fill="#111111" />
+<rect x="1077" y="91" width="3" height="3" fill="#111111" />
+<rect x="1056" y="94" width="3" height="3" fill="#111111" />
+<rect x="1059" y="94" width="3" height="3" fill="#111111" />
+<rect x="1062" y="94" width="3" height="3" fill="#111111" />
+<rect x="1065" y="94" width="3" height="3" fill="#111111" />
+<rect x="1068" y="94" width="3" height="3" fill="#111111" />
+<rect x="1071" y="94" width="3" height="3" fill="#111111" />
+<rect x="1074" y="94" width="3" height="3" fill="#111111" />
+<rect x="1077" y="94" width="3" height="3" fill="#111111" />
+<rect x="1056" y="97" width="3" height="3" fill="#111111" />
+<rect x="1059" y="97" width="3" height="3" fill="#111111" />
+<rect x="1062" y="97" width="3" height="3" fill="#111111" />
+<rect x="1065" y="97" width="3" height="3" fill="#111111" />
+<rect x="1068" y="97" width="3" height="3" fill="#111111" />
+<rect x="1071" y="97" width="3" height="3" fill="#111111" />
+<rect x="1074" y="97" width="3" height="3" fill="#111111" />
+<rect x="1077" y="97" width="3" height="3" fill="#111111" />
+<rect x="1056" y="100" width="3" height="3" fill="#111111" />
+<rect x="1059" y="100" width="3" height="3" fill="#111111" />
+<rect x="1062" y="100" width="3" height="3" fill="#111111" />
+<rect x="1065" y="100" width="3" height="3" fill="#111111" />
+<rect x="1068" y="100" width="3" height="3" fill="#111111" />
+<rect x="1071" y="100" width="3" height="3" fill="#111111" />
+<rect x="1074" y="100" width="3" height="3" fill="#111111" />
+<rect x="1077" y="100" width="3" height="3" fill="#111111" />
+<rect x="1056" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+<path d="M 4 19 L 15 2 L 26 19 L 20 19 L 20 31 L 10 31 L 10 19 Z" transform="translate(1047, 44) scale(0.8)" fill="none" stroke="#df2727" stroke-width="2.5" stroke-linejoin="round" /></g>
+<g id="key-0-7" aria-label="8">
+<rect x="1115" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1127" y="109" fill="#111111" font-size="45.9375">8</text>
+<g id="glyph-0-7" shape-rendering="crispEdges"><rect x="1209" y="91" width="24" height="24" fill="#f2f2f4" />
+<rect x="1221" y="91" width="3" height="3" fill="#111111" />
+<rect x="1224" y="91" width="3" height="3" fill="#111111" />
+<rect x="1227" y="91" width="3" height="3" fill="#111111" />
+<rect x="1230" y="91" width="3" height="3" fill="#111111" />
+<rect x="1221" y="94" width="3" height="3" fill="#111111" />
+<rect x="1224" y="94" width="3" height="3" fill="#111111" />
+<rect x="1227" y="94" width="3" height="3" fill="#111111" />
+<rect x="1230" y="94" width="3" height="3" fill="#111111" />
+<rect x="1221" y="97" width="3" height="3" fill="#111111" />
+<rect x="1224" y="97" width="3" height="3" fill="#111111" />
+<rect x="1227" y="97" width="3" height="3" fill="#111111" />
+<rect x="1230" y="97" width="3" height="3" fill="#111111" />
+<rect x="1221" y="100" width="3" height="3" fill="#111111" />
+<rect x="1224" y="100" width="3" height="3" fill="#111111" />
+<rect x="1227" y="100" width="3" height="3" fill="#111111" />
+<rect x="1230" y="100" width="3" height="3" fill="#111111" />
+<rect x="1221" y="103" width="3" height="3" fill="#111111" />
+<rect x="1224" y="103" width="3" height="3" fill="#111111" />
+<rect x="1227" y="103" width="3" height="3" fill="#111111" />
+<rect x="1230" y="103" width="3" height="3" fill="#111111" />
+<rect x="1221" y="106" width="3" height="3" fill="#111111" />
+<rect x="1224" y="106" width="3" height="3" fill="#111111" />
+<rect x="1227" y="106" width="3" height="3" fill="#111111" />
+<rect x="1230" y="106" width="3" height="3" fill="#111111" />
+<rect x="1221" y="109" width="3" height="3" fill="#111111" />
+<rect x="1224" y="109" width="3" height="3" fill="#111111" />
+<rect x="1227" y="109" width="3" height="3" fill="#111111" />
+<rect x="1230" y="109" width="3" height="3" fill="#111111" />
+<rect x="1221" y="112" width="3" height="3" fill="#111111" />
+<rect x="1224" y="112" width="3" height="3" fill="#111111" />
+<rect x="1227" y="112" width="3" height="3" fill="#111111" />
+<rect x="1230" y="112" width="3" height="3" fill="#111111" />
+<rect x="1209" y="91" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+<path d="M 2 10 L 17 10 L 17 4 L 34 15 L 17 26 L 17 20 L 2 20 Z" transform="translate(1200, 44) scale(0.8)" fill="none" stroke="#df2727" stroke-width="2.5" stroke-linejoin="round" /></g>
+<g id="key-0-8" aria-label="9">
+<rect x="1268" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1392" y="65.0" text-anchor="end" fill="#df2727" font-size="21.875">GRAPHICS</text>
+<text x="1280" y="109" fill="#111111" font-size="45.9375">9</text>
+</g>
+<g id="key-0-9" aria-label="0">
+<rect x="1421" y="40" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1545" y="65.0" text-anchor="end" fill="#df2727" font-size="21.875">RUBOUT</text>
+<text x="1433" y="109" fill="#111111" font-size="45.9375">0</text>
+</g>
+<g id="key-1-0" aria-label="Q">
+<text x="108" y="177" fill="#f4f4f4" font-size="23.4375">PLOT</text>
+<rect x="105" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="229" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">" "</text>
+<text x="117" y="254" fill="#111111" font-size="45.9375">Q</text>
+<text x="108" y="290" fill="#f4f4f4" font-size="23.4375">SIN</text>
+<g id="glyph-1-0" shape-rendering="crispEdges"><rect x="199" y="236" width="24" height="24" fill="#f2f2f4" />
+<rect x="211" y="236" width="3" height="3" fill="#111111" />
+<rect x="214" y="236" width="3" height="3" fill="#111111" />
+<rect x="217" y="236" width="3" height="3" fill="#111111" />
+<rect x="220" y="236" width="3" height="3" fill="#111111" />
+<rect x="211" y="239" width="3" height="3" fill="#111111" />
+<rect x="214" y="239" width="3" height="3" fill="#111111" />
+<rect x="217" y="239" width="3" height="3" fill="#111111" />
+<rect x="220" y="239" width="3" height="3" fill="#111111" />
+<rect x="211" y="242" width="3" height="3" fill="#111111" />
+<rect x="214" y="242" width="3" height="3" fill="#111111" />
+<rect x="217" y="242" width="3" height="3" fill="#111111" />
+<rect x="220" y="242" width="3" height="3" fill="#111111" />
+<rect x="211" y="245" width="3" height="3" fill="#111111" />
+<rect x="214" y="245" width="3" height="3" fill="#111111" />
+<rect x="217" y="245" width="3" height="3" fill="#111111" />
+<rect x="220" y="245" width="3" height="3" fill="#111111" />
+<rect x="199" y="248" width="3" height="3" fill="#111111" />
+<rect x="202" y="248" width="3" height="3" fill="#111111" />
+<rect x="205" y="248" width="3" height="3" fill="#111111" />
+<rect x="208" y="248" width="3" height="3" fill="#111111" />
+<rect x="211" y="248" width="3" height="3" fill="#111111" />
+<rect x="214" y="248" width="3" height="3" fill="#111111" />
+<rect x="217" y="248" width="3" height="3" fill="#111111" />
+<rect x="220" y="248" width="3" height="3" fill="#111111" />
+<rect x="199" y="251" width="3" height="3" fill="#111111" />
+<rect x="202" y="251" width="3" height="3" fill="#111111" />
+<rect x="205" y="251" width="3" height="3" fill="#111111" />
+<rect x="208" y="251" width="3" height="3" fill="#111111" />
+<rect x="211" y="251" width="3" height="3" fill="#111111" />
+<rect x="214" y="251" width="3" height="3" fill="#111111" />
+<rect x="217" y="251" width="3" height="3" fill="#111111" />
+<rect x="220" y="251" width="3" height="3" fill="#111111" />
+<rect x="199" y="254" width="3" height="3" fill="#111111" />
+<rect x="202" y="254" width="3" height="3" fill="#111111" />
+<rect x="205" y="254" width="3" height="3" fill="#111111" />
+<rect x="208" y="254" width="3" height="3" fill="#111111" />
+<rect x="211" y="254" width="3" height="3" fill="#111111" />
+<rect x="214" y="254" width="3" height="3" fill="#111111" />
+<rect x="217" y="254" width="3" height="3" fill="#111111" />
+<rect x="220" y="254" width="3" height="3" fill="#111111" />
+<rect x="199" y="257" width="3" height="3" fill="#111111" />
+<rect x="202" y="257" width="3" height="3" fill="#111111" />
+<rect x="205" y="257" width="3" height="3" fill="#111111" />
+<rect x="208" y="257" width="3" height="3" fill="#111111" />
+<rect x="211" y="257" width="3" height="3" fill="#111111" />
+<rect x="214" y="257" width="3" height="3" fill="#111111" />
+<rect x="217" y="257" width="3" height="3" fill="#111111" />
+<rect x="220" y="257" width="3" height="3" fill="#111111" />
+<rect x="199" y="236" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-1-1" aria-label="W">
+<text x="261" y="177" fill="#f4f4f4" font-size="23.4375">UNPLOT</text>
+<rect x="258" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="382" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">OR</text>
+<text x="270" y="254" fill="#111111" font-size="45.9375">W</text>
+<text x="261" y="290" fill="#f4f4f4" font-size="23.4375">COS</text>
+<g id="glyph-1-1" shape-rendering="crispEdges"><rect x="352" y="236" width="24" height="24" fill="#f2f2f4" />
+<rect x="352" y="236" width="3" height="3" fill="#111111" />
+<rect x="355" y="236" width="3" height="3" fill="#111111" />
+<rect x="358" y="236" width="3" height="3" fill="#111111" />
+<rect x="361" y="236" width="3" height="3" fill="#111111" />
+<rect x="352" y="239" width="3" height="3" fill="#111111" />
+<rect x="355" y="239" width="3" height="3" fill="#111111" />
+<rect x="358" y="239" width="3" height="3" fill="#111111" />
+<rect x="361" y="239" width="3" height="3" fill="#111111" />
+<rect x="352" y="242" width="3" height="3" fill="#111111" />
+<rect x="355" y="242" width="3" height="3" fill="#111111" />
+<rect x="358" y="242" width="3" height="3" fill="#111111" />
+<rect x="361" y="242" width="3" height="3" fill="#111111" />
+<rect x="352" y="245" width="3" height="3" fill="#111111" />
+<rect x="355" y="245" width="3" height="3" fill="#111111" />
+<rect x="358" y="245" width="3" height="3" fill="#111111" />
+<rect x="361" y="245" width="3" height="3" fill="#111111" />
+<rect x="352" y="248" width="3" height="3" fill="#111111" />
+<rect x="355" y="248" width="3" height="3" fill="#111111" />
+<rect x="358" y="248" width="3" height="3" fill="#111111" />
+<rect x="361" y="248" width="3" height="3" fill="#111111" />
+<rect x="364" y="248" width="3" height="3" fill="#111111" />
+<rect x="367" y="248" width="3" height="3" fill="#111111" />
+<rect x="370" y="248" width="3" height="3" fill="#111111" />
+<rect x="373" y="248" width="3" height="3" fill="#111111" />
+<rect x="352" y="251" width="3" height="3" fill="#111111" />
+<rect x="355" y="251" width="3" height="3" fill="#111111" />
+<rect x="358" y="251" width="3" height="3" fill="#111111" />
+<rect x="361" y="251" width="3" height="3" fill="#111111" />
+<rect x="364" y="251" width="3" height="3" fill="#111111" />
+<rect x="367" y="251" width="3" height="3" fill="#111111" />
+<rect x="370" y="251" width="3" height="3" fill="#111111" />
+<rect x="373" y="251" width="3" height="3" fill="#111111" />
+<rect x="352" y="254" width="3" height="3" fill="#111111" />
+<rect x="355" y="254" width="3" height="3" fill="#111111" />
+<rect x="358" y="254" width="3" height="3" fill="#111111" />
+<rect x="361" y="254" width="3" height="3" fill="#111111" />
+<rect x="364" y="254" width="3" height="3" fill="#111111" />
+<rect x="367" y="254" width="3" height="3" fill="#111111" />
+<rect x="370" y="254" width="3" height="3" fill="#111111" />
+<rect x="373" y="254" width="3" height="3" fill="#111111" />
+<rect x="352" y="257" width="3" height="3" fill="#111111" />
+<rect x="355" y="257" width="3" height="3" fill="#111111" />
+<rect x="358" y="257" width="3" height="3" fill="#111111" />
+<rect x="361" y="257" width="3" height="3" fill="#111111" />
+<rect x="364" y="257" width="3" height="3" fill="#111111" />
+<rect x="367" y="257" width="3" height="3" fill="#111111" />
+<rect x="370" y="257" width="3" height="3" fill="#111111" />
+<rect x="373" y="257" width="3" height="3" fill="#111111" />
+<rect x="352" y="236" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-1-2" aria-label="E">
+<text x="414" y="177" fill="#f4f4f4" font-size="23.4375">REM</text>
+<rect x="411" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="535" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">STEP</text>
+<text x="423" y="254" fill="#111111" font-size="45.9375">E</text>
+<text x="414" y="290" fill="#f4f4f4" font-size="23.4375">TAN</text>
+<g id="glyph-1-2" shape-rendering="crispEdges"><rect x="505" y="236" width="24" height="24" fill="#f2f2f4" />
+<rect x="505" y="236" width="3" height="3" fill="#111111" />
+<rect x="508" y="236" width="3" height="3" fill="#111111" />
+<rect x="511" y="236" width="3" height="3" fill="#111111" />
+<rect x="514" y="236" width="3" height="3" fill="#111111" />
+<rect x="517" y="236" width="3" height="3" fill="#111111" />
+<rect x="520" y="236" width="3" height="3" fill="#111111" />
+<rect x="523" y="236" width="3" height="3" fill="#111111" />
+<rect x="526" y="236" width="3" height="3" fill="#111111" />
+<rect x="505" y="239" width="3" height="3" fill="#111111" />
+<rect x="508" y="239" width="3" height="3" fill="#111111" />
+<rect x="511" y="239" width="3" height="3" fill="#111111" />
+<rect x="514" y="239" width="3" height="3" fill="#111111" />
+<rect x="517" y="239" width="3" height="3" fill="#111111" />
+<rect x="520" y="239" width="3" height="3" fill="#111111" />
+<rect x="523" y="239" width="3" height="3" fill="#111111" />
+<rect x="526" y="239" width="3" height="3" fill="#111111" />
+<rect x="505" y="242" width="3" height="3" fill="#111111" />
+<rect x="508" y="242" width="3" height="3" fill="#111111" />
+<rect x="511" y="242" width="3" height="3" fill="#111111" />
+<rect x="514" y="242" width="3" height="3" fill="#111111" />
+<rect x="517" y="242" width="3" height="3" fill="#111111" />
+<rect x="520" y="242" width="3" height="3" fill="#111111" />
+<rect x="523" y="242" width="3" height="3" fill="#111111" />
+<rect x="526" y="242" width="3" height="3" fill="#111111" />
+<rect x="505" y="245" width="3" height="3" fill="#111111" />
+<rect x="508" y="245" width="3" height="3" fill="#111111" />
+<rect x="511" y="245" width="3" height="3" fill="#111111" />
+<rect x="514" y="245" width="3" height="3" fill="#111111" />
+<rect x="517" y="245" width="3" height="3" fill="#111111" />
+<rect x="520" y="245" width="3" height="3" fill="#111111" />
+<rect x="523" y="245" width="3" height="3" fill="#111111" />
+<rect x="526" y="245" width="3" height="3" fill="#111111" />
+<rect x="505" y="248" width="3" height="3" fill="#111111" />
+<rect x="508" y="248" width="3" height="3" fill="#111111" />
+<rect x="511" y="248" width="3" height="3" fill="#111111" />
+<rect x="514" y="248" width="3" height="3" fill="#111111" />
+<rect x="505" y="251" width="3" height="3" fill="#111111" />
+<rect x="508" y="251" width="3" height="3" fill="#111111" />
+<rect x="511" y="251" width="3" height="3" fill="#111111" />
+<rect x="514" y="251" width="3" height="3" fill="#111111" />
+<rect x="505" y="254" width="3" height="3" fill="#111111" />
+<rect x="508" y="254" width="3" height="3" fill="#111111" />
+<rect x="511" y="254" width="3" height="3" fill="#111111" />
+<rect x="514" y="254" width="3" height="3" fill="#111111" />
+<rect x="505" y="257" width="3" height="3" fill="#111111" />
+<rect x="508" y="257" width="3" height="3" fill="#111111" />
+<rect x="511" y="257" width="3" height="3" fill="#111111" />
+<rect x="514" y="257" width="3" height="3" fill="#111111" />
+<rect x="505" y="236" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-1-3" aria-label="R">
+<text x="567" y="177" fill="#f4f4f4" font-size="23.4375">RUN</text>
+<rect x="564" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="688" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">≤</text>
+<text x="576" y="254" fill="#111111" font-size="45.9375">R</text>
+<text x="567" y="290" fill="#f4f4f4" font-size="23.4375">INT</text>
+<g id="glyph-1-3" shape-rendering="crispEdges"><rect x="658" y="236" width="24" height="24" fill="#f2f2f4" />
+<rect x="658" y="236" width="3" height="3" fill="#111111" />
+<rect x="661" y="236" width="3" height="3" fill="#111111" />
+<rect x="664" y="236" width="3" height="3" fill="#111111" />
+<rect x="667" y="236" width="3" height="3" fill="#111111" />
+<rect x="670" y="236" width="3" height="3" fill="#111111" />
+<rect x="673" y="236" width="3" height="3" fill="#111111" />
+<rect x="676" y="236" width="3" height="3" fill="#111111" />
+<rect x="679" y="236" width="3" height="3" fill="#111111" />
+<rect x="658" y="239" width="3" height="3" fill="#111111" />
+<rect x="661" y="239" width="3" height="3" fill="#111111" />
+<rect x="664" y="239" width="3" height="3" fill="#111111" />
+<rect x="667" y="239" width="3" height="3" fill="#111111" />
+<rect x="670" y="239" width="3" height="3" fill="#111111" />
+<rect x="673" y="239" width="3" height="3" fill="#111111" />
+<rect x="676" y="239" width="3" height="3" fill="#111111" />
+<rect x="679" y="239" width="3" height="3" fill="#111111" />
+<rect x="658" y="242" width="3" height="3" fill="#111111" />
+<rect x="661" y="242" width="3" height="3" fill="#111111" />
+<rect x="664" y="242" width="3" height="3" fill="#111111" />
+<rect x="667" y="242" width="3" height="3" fill="#111111" />
+<rect x="670" y="242" width="3" height="3" fill="#111111" />
+<rect x="673" y="242" width="3" height="3" fill="#111111" />
+<rect x="676" y="242" width="3" height="3" fill="#111111" />
+<rect x="679" y="242" width="3" height="3" fill="#111111" />
+<rect x="658" y="245" width="3" height="3" fill="#111111" />
+<rect x="661" y="245" width="3" height="3" fill="#111111" />
+<rect x="664" y="245" width="3" height="3" fill="#111111" />
+<rect x="667" y="245" width="3" height="3" fill="#111111" />
+<rect x="670" y="245" width="3" height="3" fill="#111111" />
+<rect x="673" y="245" width="3" height="3" fill="#111111" />
+<rect x="676" y="245" width="3" height="3" fill="#111111" />
+<rect x="679" y="245" width="3" height="3" fill="#111111" />
+<rect x="670" y="248" width="3" height="3" fill="#111111" />
+<rect x="673" y="248" width="3" height="3" fill="#111111" />
+<rect x="676" y="248" width="3" height="3" fill="#111111" />
+<rect x="679" y="248" width="3" height="3" fill="#111111" />
+<rect x="670" y="251" width="3" height="3" fill="#111111" />
+<rect x="673" y="251" width="3" height="3" fill="#111111" />
+<rect x="676" y="251" width="3" height="3" fill="#111111" />
+<rect x="679" y="251" width="3" height="3" fill="#111111" />
+<rect x="670" y="254" width="3" height="3" fill="#111111" />
+<rect x="673" y="254" width="3" height="3" fill="#111111" />
+<rect x="676" y="254" width="3" height="3" fill="#111111" />
+<rect x="679" y="254" width="3" height="3" fill="#111111" />
+<rect x="670" y="257" width="3" height="3" fill="#111111" />
+<rect x="673" y="257" width="3" height="3" fill="#111111" />
+<rect x="676" y="257" width="3" height="3" fill="#111111" />
+<rect x="679" y="257" width="3" height="3" fill="#111111" />
+<rect x="658" y="236" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-1-4" aria-label="T">
+<text x="720" y="177" fill="#f4f4f4" font-size="23.4375">RAND</text>
+<rect x="717" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="841" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">≠</text>
+<text x="729" y="254" fill="#111111" font-size="45.9375">T</text>
+<text x="720" y="290" fill="#f4f4f4" font-size="23.4375">RND</text>
+<g id="glyph-1-4" shape-rendering="crispEdges"><rect x="811" y="236" width="24" height="24" fill="#f2f2f4" />
+<rect x="823" y="236" width="3" height="3" fill="#111111" />
+<rect x="826" y="236" width="3" height="3" fill="#111111" />
+<rect x="829" y="236" width="3" height="3" fill="#111111" />
+<rect x="832" y="236" width="3" height="3" fill="#111111" />
+<rect x="823" y="239" width="3" height="3" fill="#111111" />
+<rect x="826" y="239" width="3" height="3" fill="#111111" />
+<rect x="829" y="239" width="3" height="3" fill="#111111" />
+<rect x="832" y="239" width="3" height="3" fill="#111111" />
+<rect x="823" y="242" width="3" height="3" fill="#111111" />
+<rect x="826" y="242" width="3" height="3" fill="#111111" />
+<rect x="829" y="242" width="3" height="3" fill="#111111" />
+<rect x="832" y="242" width="3" height="3" fill="#111111" />
+<rect x="823" y="245" width="3" height="3" fill="#111111" />
+<rect x="826" y="245" width="3" height="3" fill="#111111" />
+<rect x="829" y="245" width="3" height="3" fill="#111111" />
+<rect x="832" y="245" width="3" height="3" fill="#111111" />
+<rect x="811" y="248" width="3" height="3" fill="#111111" />
+<rect x="814" y="248" width="3" height="3" fill="#111111" />
+<rect x="817" y="248" width="3" height="3" fill="#111111" />
+<rect x="820" y="248" width="3" height="3" fill="#111111" />
+<rect x="811" y="251" width="3" height="3" fill="#111111" />
+<rect x="814" y="251" width="3" height="3" fill="#111111" />
+<rect x="817" y="251" width="3" height="3" fill="#111111" />
+<rect x="820" y="251" width="3" height="3" fill="#111111" />
+<rect x="811" y="254" width="3" height="3" fill="#111111" />
+<rect x="814" y="254" width="3" height="3" fill="#111111" />
+<rect x="817" y="254" width="3" height="3" fill="#111111" />
+<rect x="820" y="254" width="3" height="3" fill="#111111" />
+<rect x="811" y="257" width="3" height="3" fill="#111111" />
+<rect x="814" y="257" width="3" height="3" fill="#111111" />
+<rect x="817" y="257" width="3" height="3" fill="#111111" />
+<rect x="820" y="257" width="3" height="3" fill="#111111" />
+<rect x="811" y="236" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-1-5" aria-label="Y">
+<text x="873" y="177" fill="#f4f4f4" font-size="23.4375">RETURN</text>
+<rect x="870" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="994" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">≥</text>
+<text x="882" y="254" fill="#111111" font-size="45.9375">Y</text>
+<text x="873" y="290" fill="#f4f4f4" font-size="23.4375">STR$</text>
+<g id="glyph-1-5" shape-rendering="crispEdges"><rect x="964" y="236" width="24" height="24" fill="#f2f2f4" />
+<rect x="964" y="236" width="3" height="3" fill="#111111" />
+<rect x="967" y="236" width="3" height="3" fill="#111111" />
+<rect x="970" y="236" width="3" height="3" fill="#111111" />
+<rect x="973" y="236" width="3" height="3" fill="#111111" />
+<rect x="964" y="239" width="3" height="3" fill="#111111" />
+<rect x="967" y="239" width="3" height="3" fill="#111111" />
+<rect x="970" y="239" width="3" height="3" fill="#111111" />
+<rect x="973" y="239" width="3" height="3" fill="#111111" />
+<rect x="964" y="242" width="3" height="3" fill="#111111" />
+<rect x="967" y="242" width="3" height="3" fill="#111111" />
+<rect x="970" y="242" width="3" height="3" fill="#111111" />
+<rect x="973" y="242" width="3" height="3" fill="#111111" />
+<rect x="964" y="245" width="3" height="3" fill="#111111" />
+<rect x="967" y="245" width="3" height="3" fill="#111111" />
+<rect x="970" y="245" width="3" height="3" fill="#111111" />
+<rect x="973" y="245" width="3" height="3" fill="#111111" />
+<rect x="976" y="248" width="3" height="3" fill="#111111" />
+<rect x="979" y="248" width="3" height="3" fill="#111111" />
+<rect x="982" y="248" width="3" height="3" fill="#111111" />
+<rect x="985" y="248" width="3" height="3" fill="#111111" />
+<rect x="976" y="251" width="3" height="3" fill="#111111" />
+<rect x="979" y="251" width="3" height="3" fill="#111111" />
+<rect x="982" y="251" width="3" height="3" fill="#111111" />
+<rect x="985" y="251" width="3" height="3" fill="#111111" />
+<rect x="976" y="254" width="3" height="3" fill="#111111" />
+<rect x="979" y="254" width="3" height="3" fill="#111111" />
+<rect x="982" y="254" width="3" height="3" fill="#111111" />
+<rect x="985" y="254" width="3" height="3" fill="#111111" />
+<rect x="976" y="257" width="3" height="3" fill="#111111" />
+<rect x="979" y="257" width="3" height="3" fill="#111111" />
+<rect x="982" y="257" width="3" height="3" fill="#111111" />
+<rect x="985" y="257" width="3" height="3" fill="#111111" />
+<rect x="964" y="236" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-1-6" aria-label="U">
+<text x="1026" y="177" fill="#f4f4f4" font-size="23.4375">IF</text>
+<rect x="1023" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1147" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">$</text>
+<text x="1035" y="254" fill="#111111" font-size="45.9375">U</text>
+<text x="1026" y="290" fill="#f4f4f4" font-size="23.4375">CHR$</text>
+</g>
+<g id="key-1-7" aria-label="I">
+<text x="1179" y="177" fill="#f4f4f4" font-size="23.4375">INPUT</text>
+<rect x="1176" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1300" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">(</text>
+<text x="1188" y="254" fill="#111111" font-size="45.9375">I</text>
+<text x="1179" y="290" fill="#f4f4f4" font-size="23.4375">CODE</text>
+</g>
+<g id="key-1-8" aria-label="O">
+<text x="1332" y="177" fill="#f4f4f4" font-size="23.4375">POKE</text>
+<rect x="1329" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1453" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">)</text>
+<text x="1341" y="254" fill="#111111" font-size="45.9375">O</text>
+<text x="1332" y="290" fill="#f4f4f4" font-size="23.4375">PEEK</text>
+</g>
+<g id="key-1-9" aria-label="P">
+<text x="1485" y="177" fill="#f4f4f4" font-size="23.4375">PRINT</text>
+<rect x="1482" y="185" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1606" y="210.0" text-anchor="end" fill="#df2727" font-size="28.125">"</text>
+<text x="1494" y="254" fill="#111111" font-size="45.9375">P</text>
+<text x="1485" y="290" fill="#f4f4f4" font-size="23.4375">TAB</text>
+</g>
+<g id="key-2-0" aria-label="A">
+<text x="146" y="322" fill="#f4f4f4" font-size="23.4375">NEW</text>
+<rect x="143" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="267" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">STOP</text>
+<text x="155" y="399" fill="#111111" font-size="45.9375">A</text>
+<text x="146" y="435" fill="#f4f4f4" font-size="23.4375">ARCSIN</text>
+<g id="glyph-2-0" shape-rendering="crispEdges"><rect x="237" y="381" width="24" height="24" fill="#f2f2f4" />
+<rect x="237" y="381" width="3" height="3" fill="#111111" />
+<rect x="243" y="381" width="3" height="3" fill="#111111" />
+<rect x="249" y="381" width="3" height="3" fill="#111111" />
+<rect x="255" y="381" width="3" height="3" fill="#111111" />
+<rect x="240" y="384" width="3" height="3" fill="#111111" />
+<rect x="246" y="384" width="3" height="3" fill="#111111" />
+<rect x="252" y="384" width="3" height="3" fill="#111111" />
+<rect x="258" y="384" width="3" height="3" fill="#111111" />
+<rect x="237" y="387" width="3" height="3" fill="#111111" />
+<rect x="243" y="387" width="3" height="3" fill="#111111" />
+<rect x="249" y="387" width="3" height="3" fill="#111111" />
+<rect x="255" y="387" width="3" height="3" fill="#111111" />
+<rect x="240" y="390" width="3" height="3" fill="#111111" />
+<rect x="246" y="390" width="3" height="3" fill="#111111" />
+<rect x="252" y="390" width="3" height="3" fill="#111111" />
+<rect x="258" y="390" width="3" height="3" fill="#111111" />
+<rect x="237" y="393" width="3" height="3" fill="#111111" />
+<rect x="243" y="393" width="3" height="3" fill="#111111" />
+<rect x="249" y="393" width="3" height="3" fill="#111111" />
+<rect x="255" y="393" width="3" height="3" fill="#111111" />
+<rect x="240" y="396" width="3" height="3" fill="#111111" />
+<rect x="246" y="396" width="3" height="3" fill="#111111" />
+<rect x="252" y="396" width="3" height="3" fill="#111111" />
+<rect x="258" y="396" width="3" height="3" fill="#111111" />
+<rect x="237" y="399" width="3" height="3" fill="#111111" />
+<rect x="243" y="399" width="3" height="3" fill="#111111" />
+<rect x="249" y="399" width="3" height="3" fill="#111111" />
+<rect x="255" y="399" width="3" height="3" fill="#111111" />
+<rect x="240" y="402" width="3" height="3" fill="#111111" />
+<rect x="246" y="402" width="3" height="3" fill="#111111" />
+<rect x="252" y="402" width="3" height="3" fill="#111111" />
+<rect x="258" y="402" width="3" height="3" fill="#111111" />
+<rect x="237" y="381" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-2-1" aria-label="S">
+<text x="299" y="322" fill="#f4f4f4" font-size="23.4375">SAVE</text>
+<rect x="296" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="420" y="355.0" text-anchor="end" fill="#df2727" font-size="21.875">LPRINT</text>
+<text x="308" y="399" fill="#111111" font-size="45.9375">S</text>
+<text x="299" y="435" fill="#f4f4f4" font-size="23.4375">ARCCOS</text>
+<g id="glyph-2-1" shape-rendering="crispEdges"><rect x="390" y="381" width="24" height="24" fill="#f2f2f4" />
+<rect x="390" y="381" width="3" height="3" fill="#111111" />
+<rect x="396" y="381" width="3" height="3" fill="#111111" />
+<rect x="402" y="381" width="3" height="3" fill="#111111" />
+<rect x="408" y="381" width="3" height="3" fill="#111111" />
+<rect x="393" y="384" width="3" height="3" fill="#111111" />
+<rect x="399" y="384" width="3" height="3" fill="#111111" />
+<rect x="405" y="384" width="3" height="3" fill="#111111" />
+<rect x="411" y="384" width="3" height="3" fill="#111111" />
+<rect x="390" y="387" width="3" height="3" fill="#111111" />
+<rect x="396" y="387" width="3" height="3" fill="#111111" />
+<rect x="402" y="387" width="3" height="3" fill="#111111" />
+<rect x="408" y="387" width="3" height="3" fill="#111111" />
+<rect x="393" y="390" width="3" height="3" fill="#111111" />
+<rect x="399" y="390" width="3" height="3" fill="#111111" />
+<rect x="405" y="390" width="3" height="3" fill="#111111" />
+<rect x="411" y="390" width="3" height="3" fill="#111111" />
+<rect x="390" y="381" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-2-2" aria-label="D">
+<text x="452" y="322" fill="#f4f4f4" font-size="23.4375">DIM</text>
+<rect x="449" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="573" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">SLOW</text>
+<text x="461" y="399" fill="#111111" font-size="45.9375">D</text>
+<text x="452" y="435" fill="#f4f4f4" font-size="23.4375">ARCTAN</text>
+<g id="glyph-2-2" shape-rendering="crispEdges"><rect x="543" y="381" width="24" height="24" fill="#f2f2f4" />
+<rect x="543" y="393" width="3" height="3" fill="#111111" />
+<rect x="549" y="393" width="3" height="3" fill="#111111" />
+<rect x="555" y="393" width="3" height="3" fill="#111111" />
+<rect x="561" y="393" width="3" height="3" fill="#111111" />
+<rect x="546" y="396" width="3" height="3" fill="#111111" />
+<rect x="552" y="396" width="3" height="3" fill="#111111" />
+<rect x="558" y="396" width="3" height="3" fill="#111111" />
+<rect x="564" y="396" width="3" height="3" fill="#111111" />
+<rect x="543" y="399" width="3" height="3" fill="#111111" />
+<rect x="549" y="399" width="3" height="3" fill="#111111" />
+<rect x="555" y="399" width="3" height="3" fill="#111111" />
+<rect x="561" y="399" width="3" height="3" fill="#111111" />
+<rect x="546" y="402" width="3" height="3" fill="#111111" />
+<rect x="552" y="402" width="3" height="3" fill="#111111" />
+<rect x="558" y="402" width="3" height="3" fill="#111111" />
+<rect x="564" y="402" width="3" height="3" fill="#111111" />
+<rect x="543" y="381" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-2-3" aria-label="F">
+<text x="605" y="322" fill="#f4f4f4" font-size="23.4375">FOR</text>
+<rect x="602" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="726" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">FAST</text>
+<text x="614" y="399" fill="#111111" font-size="45.9375">F</text>
+<text x="605" y="435" fill="#f4f4f4" font-size="23.4375">SGN</text>
+<g id="glyph-2-3" shape-rendering="crispEdges"><rect x="696" y="381" width="24" height="24" fill="#f2f2f4" />
+<rect x="699" y="381" width="3" height="3" fill="#111111" />
+<rect x="705" y="381" width="3" height="3" fill="#111111" />
+<rect x="711" y="381" width="3" height="3" fill="#111111" />
+<rect x="717" y="381" width="3" height="3" fill="#111111" />
+<rect x="696" y="384" width="3" height="3" fill="#111111" />
+<rect x="702" y="384" width="3" height="3" fill="#111111" />
+<rect x="708" y="384" width="3" height="3" fill="#111111" />
+<rect x="714" y="384" width="3" height="3" fill="#111111" />
+<rect x="699" y="387" width="3" height="3" fill="#111111" />
+<rect x="705" y="387" width="3" height="3" fill="#111111" />
+<rect x="711" y="387" width="3" height="3" fill="#111111" />
+<rect x="717" y="387" width="3" height="3" fill="#111111" />
+<rect x="696" y="390" width="3" height="3" fill="#111111" />
+<rect x="702" y="390" width="3" height="3" fill="#111111" />
+<rect x="708" y="390" width="3" height="3" fill="#111111" />
+<rect x="714" y="390" width="3" height="3" fill="#111111" />
+<rect x="696" y="393" width="3" height="3" fill="#111111" />
+<rect x="699" y="393" width="3" height="3" fill="#111111" />
+<rect x="702" y="393" width="3" height="3" fill="#111111" />
+<rect x="705" y="393" width="3" height="3" fill="#111111" />
+<rect x="708" y="393" width="3" height="3" fill="#111111" />
+<rect x="711" y="393" width="3" height="3" fill="#111111" />
+<rect x="714" y="393" width="3" height="3" fill="#111111" />
+<rect x="717" y="393" width="3" height="3" fill="#111111" />
+<rect x="696" y="396" width="3" height="3" fill="#111111" />
+<rect x="699" y="396" width="3" height="3" fill="#111111" />
+<rect x="702" y="396" width="3" height="3" fill="#111111" />
+<rect x="705" y="396" width="3" height="3" fill="#111111" />
+<rect x="708" y="396" width="3" height="3" fill="#111111" />
+<rect x="711" y="396" width="3" height="3" fill="#111111" />
+<rect x="714" y="396" width="3" height="3" fill="#111111" />
+<rect x="717" y="396" width="3" height="3" fill="#111111" />
+<rect x="696" y="399" width="3" height="3" fill="#111111" />
+<rect x="699" y="399" width="3" height="3" fill="#111111" />
+<rect x="702" y="399" width="3" height="3" fill="#111111" />
+<rect x="705" y="399" width="3" height="3" fill="#111111" />
+<rect x="708" y="399" width="3" height="3" fill="#111111" />
+<rect x="711" y="399" width="3" height="3" fill="#111111" />
+<rect x="714" y="399" width="3" height="3" fill="#111111" />
+<rect x="717" y="399" width="3" height="3" fill="#111111" />
+<rect x="696" y="402" width="3" height="3" fill="#111111" />
+<rect x="699" y="402" width="3" height="3" fill="#111111" />
+<rect x="702" y="402" width="3" height="3" fill="#111111" />
+<rect x="705" y="402" width="3" height="3" fill="#111111" />
+<rect x="708" y="402" width="3" height="3" fill="#111111" />
+<rect x="711" y="402" width="3" height="3" fill="#111111" />
+<rect x="714" y="402" width="3" height="3" fill="#111111" />
+<rect x="717" y="402" width="3" height="3" fill="#111111" />
+<rect x="696" y="381" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-2-4" aria-label="G">
+<text x="758" y="322" fill="#f4f4f4" font-size="23.4375">GOTO</text>
+<rect x="755" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="879" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">LLIST</text>
+<text x="767" y="399" fill="#111111" font-size="45.9375">G</text>
+<text x="758" y="435" fill="#f4f4f4" font-size="23.4375">ABS</text>
+<g id="glyph-2-4" shape-rendering="crispEdges"><rect x="849" y="381" width="24" height="24" fill="#f2f2f4" />
+<rect x="849" y="381" width="3" height="3" fill="#111111" />
+<rect x="852" y="381" width="3" height="3" fill="#111111" />
+<rect x="855" y="381" width="3" height="3" fill="#111111" />
+<rect x="858" y="381" width="3" height="3" fill="#111111" />
+<rect x="861" y="381" width="3" height="3" fill="#111111" />
+<rect x="864" y="381" width="3" height="3" fill="#111111" />
+<rect x="867" y="381" width="3" height="3" fill="#111111" />
+<rect x="870" y="381" width="3" height="3" fill="#111111" />
+<rect x="849" y="384" width="3" height="3" fill="#111111" />
+<rect x="852" y="384" width="3" height="3" fill="#111111" />
+<rect x="855" y="384" width="3" height="3" fill="#111111" />
+<rect x="858" y="384" width="3" height="3" fill="#111111" />
+<rect x="861" y="384" width="3" height="3" fill="#111111" />
+<rect x="864" y="384" width="3" height="3" fill="#111111" />
+<rect x="867" y="384" width="3" height="3" fill="#111111" />
+<rect x="870" y="384" width="3" height="3" fill="#111111" />
+<rect x="849" y="387" width="3" height="3" fill="#111111" />
+<rect x="852" y="387" width="3" height="3" fill="#111111" />
+<rect x="855" y="387" width="3" height="3" fill="#111111" />
+<rect x="858" y="387" width="3" height="3" fill="#111111" />
+<rect x="861" y="387" width="3" height="3" fill="#111111" />
+<rect x="864" y="387" width="3" height="3" fill="#111111" />
+<rect x="867" y="387" width="3" height="3" fill="#111111" />
+<rect x="870" y="387" width="3" height="3" fill="#111111" />
+<rect x="849" y="390" width="3" height="3" fill="#111111" />
+<rect x="852" y="390" width="3" height="3" fill="#111111" />
+<rect x="855" y="390" width="3" height="3" fill="#111111" />
+<rect x="858" y="390" width="3" height="3" fill="#111111" />
+<rect x="861" y="390" width="3" height="3" fill="#111111" />
+<rect x="864" y="390" width="3" height="3" fill="#111111" />
+<rect x="867" y="390" width="3" height="3" fill="#111111" />
+<rect x="870" y="390" width="3" height="3" fill="#111111" />
+<rect x="852" y="393" width="3" height="3" fill="#111111" />
+<rect x="858" y="393" width="3" height="3" fill="#111111" />
+<rect x="864" y="393" width="3" height="3" fill="#111111" />
+<rect x="870" y="393" width="3" height="3" fill="#111111" />
+<rect x="849" y="396" width="3" height="3" fill="#111111" />
+<rect x="855" y="396" width="3" height="3" fill="#111111" />
+<rect x="861" y="396" width="3" height="3" fill="#111111" />
+<rect x="867" y="396" width="3" height="3" fill="#111111" />
+<rect x="852" y="399" width="3" height="3" fill="#111111" />
+<rect x="858" y="399" width="3" height="3" fill="#111111" />
+<rect x="864" y="399" width="3" height="3" fill="#111111" />
+<rect x="870" y="399" width="3" height="3" fill="#111111" />
+<rect x="849" y="402" width="3" height="3" fill="#111111" />
+<rect x="855" y="402" width="3" height="3" fill="#111111" />
+<rect x="861" y="402" width="3" height="3" fill="#111111" />
+<rect x="867" y="402" width="3" height="3" fill="#111111" />
+<rect x="849" y="381" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-2-5" aria-label="H">
+<text x="911" y="322" fill="#f4f4f4" font-size="23.4375">GOSUB</text>
+<rect x="908" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1032" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">**</text>
+<text x="920" y="399" fill="#111111" font-size="45.9375">H</text>
+<text x="911" y="435" fill="#f4f4f4" font-size="23.4375">SQR</text>
+<g id="glyph-2-5" shape-rendering="crispEdges"><rect x="1002" y="381" width="24" height="24" fill="#f2f2f4" />
+<rect x="1005" y="381" width="3" height="3" fill="#111111" />
+<rect x="1011" y="381" width="3" height="3" fill="#111111" />
+<rect x="1017" y="381" width="3" height="3" fill="#111111" />
+<rect x="1023" y="381" width="3" height="3" fill="#111111" />
+<rect x="1002" y="384" width="3" height="3" fill="#111111" />
+<rect x="1008" y="384" width="3" height="3" fill="#111111" />
+<rect x="1014" y="384" width="3" height="3" fill="#111111" />
+<rect x="1020" y="384" width="3" height="3" fill="#111111" />
+<rect x="1005" y="387" width="3" height="3" fill="#111111" />
+<rect x="1011" y="387" width="3" height="3" fill="#111111" />
+<rect x="1017" y="387" width="3" height="3" fill="#111111" />
+<rect x="1023" y="387" width="3" height="3" fill="#111111" />
+<rect x="1002" y="390" width="3" height="3" fill="#111111" />
+<rect x="1008" y="390" width="3" height="3" fill="#111111" />
+<rect x="1014" y="390" width="3" height="3" fill="#111111" />
+<rect x="1020" y="390" width="3" height="3" fill="#111111" />
+<rect x="1005" y="393" width="3" height="3" fill="#111111" />
+<rect x="1011" y="393" width="3" height="3" fill="#111111" />
+<rect x="1017" y="393" width="3" height="3" fill="#111111" />
+<rect x="1023" y="393" width="3" height="3" fill="#111111" />
+<rect x="1002" y="396" width="3" height="3" fill="#111111" />
+<rect x="1008" y="396" width="3" height="3" fill="#111111" />
+<rect x="1014" y="396" width="3" height="3" fill="#111111" />
+<rect x="1020" y="396" width="3" height="3" fill="#111111" />
+<rect x="1005" y="399" width="3" height="3" fill="#111111" />
+<rect x="1011" y="399" width="3" height="3" fill="#111111" />
+<rect x="1017" y="399" width="3" height="3" fill="#111111" />
+<rect x="1023" y="399" width="3" height="3" fill="#111111" />
+<rect x="1002" y="402" width="3" height="3" fill="#111111" />
+<rect x="1008" y="402" width="3" height="3" fill="#111111" />
+<rect x="1014" y="402" width="3" height="3" fill="#111111" />
+<rect x="1020" y="402" width="3" height="3" fill="#111111" />
+<rect x="1002" y="381" width="24" height="24" fill="none" stroke="#111111" stroke-width="1" /></g>
+</g>
+<g id="key-2-6" aria-label="J">
+<text x="1064" y="322" fill="#f4f4f4" font-size="23.4375">LOAD</text>
+<rect x="1061" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1185" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">−</text>
+<text x="1073" y="399" fill="#111111" font-size="45.9375">J</text>
+<text x="1064" y="435" fill="#f4f4f4" font-size="23.4375">VAL</text>
+</g>
+<g id="key-2-7" aria-label="K">
+<text x="1217" y="322" fill="#f4f4f4" font-size="23.4375">LIST</text>
+<rect x="1214" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1338" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">+</text>
+<text x="1226" y="399" fill="#111111" font-size="45.9375">K</text>
+<text x="1217" y="435" fill="#f4f4f4" font-size="23.4375">LEN</text>
+</g>
+<g id="key-2-8" aria-label="L">
+<text x="1370" y="322" fill="#f4f4f4" font-size="23.4375">LET</text>
+<rect x="1367" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1491" y="355.0" text-anchor="end" fill="#df2727" font-size="28.125">=</text>
+<text x="1379" y="399" fill="#111111" font-size="45.9375">L</text>
+<text x="1370" y="435" fill="#f4f4f4" font-size="23.4375">USR</text>
+</g>
+<g id="key-2-9" aria-label="NEW LINE">
+<rect x="1520" y="330" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1644" y="355.0" text-anchor="end" fill="#df2727" font-size="21.875">FUNCTION</text>
+<text x="1532" y="399" fill="#111111" font-size="27.5" textLength="108" lengthAdjust="spacingAndGlyphs">NEW LINE</text>
+</g>
+<g id="key-3-0" aria-label="SHIFT">
+<rect x="58" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="70" y="544" fill="#df2727" font-size="38.75">SHIFT</text>
+</g>
+<g id="key-3-1" aria-label="Z">
+<text x="214" y="467" fill="#f4f4f4" font-size="23.4375">COPY</text>
+<rect x="211" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="335" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">:</text>
+<text x="223" y="544" fill="#111111" font-size="45.9375">Z</text>
+<text x="214" y="580" fill="#f4f4f4" font-size="23.4375">LN</text>
+</g>
+<g id="key-3-2" aria-label="X">
+<text x="367" y="467" fill="#f4f4f4" font-size="23.4375">CLEAR</text>
+<rect x="364" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="488" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">;</text>
+<text x="376" y="544" fill="#111111" font-size="45.9375">X</text>
+<text x="367" y="580" fill="#f4f4f4" font-size="23.4375">EXP</text>
+</g>
+<g id="key-3-3" aria-label="C">
+<text x="520" y="467" fill="#f4f4f4" font-size="23.4375">CONT</text>
+<rect x="517" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="641" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">?</text>
+<text x="529" y="544" fill="#111111" font-size="45.9375">C</text>
+<text x="520" y="580" fill="#f4f4f4" font-size="23.4375">AT</text>
+</g>
+<g id="key-3-4" aria-label="V">
+<text x="673" y="467" fill="#f4f4f4" font-size="23.4375">CLS</text>
+<rect x="670" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="794" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">/</text>
+<text x="682" y="544" fill="#111111" font-size="45.9375">V</text>
+</g>
+<g id="key-3-5" aria-label="B">
+<text x="826" y="467" fill="#f4f4f4" font-size="23.4375">SCROLL</text>
+<rect x="823" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="947" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">*</text>
+<text x="835" y="544" fill="#111111" font-size="45.9375">B</text>
+<text x="826" y="580" fill="#f4f4f4" font-size="23.4375">INKEY$</text>
+</g>
+<g id="key-3-6" aria-label="N">
+<text x="979" y="467" fill="#f4f4f4" font-size="23.4375">NEXT</text>
+<rect x="976" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1100" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">&lt;</text>
+<text x="988" y="544" fill="#111111" font-size="45.9375">N</text>
+<text x="979" y="580" fill="#f4f4f4" font-size="23.4375">NOT</text>
+</g>
+<g id="key-3-7" aria-label="M">
+<text x="1132" y="467" fill="#f4f4f4" font-size="23.4375">PAUSE</text>
+<rect x="1129" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1253" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">&gt;</text>
+<text x="1141" y="544" fill="#111111" font-size="45.9375">M</text>
+<text x="1132" y="580" fill="#f4f4f4" font-size="23.4375">π</text>
+</g>
+<g id="key-3-8" aria-label=".">
+<rect x="1282" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1406" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">,</text>
+<text x="1294" y="544" fill="#111111" font-size="45.9375">.</text>
+</g>
+<g id="key-3-9" aria-label="SPACE">
+<text x="1438" y="467" fill="#f4f4f4" font-size="23.4375">BREAK</text>
+<rect x="1435" y="475" width="131" height="86" rx="7" fill="#f2f2f4" />
+<text x="1559" y="500.0" text-anchor="end" fill="#df2727" font-size="28.125">£</text>
+<text x="1447" y="544" fill="#111111" font-size="38.75" textLength="108" lengthAdjust="spacingAndGlyphs">SPACE</text>
+</g>
+</g></svg>
