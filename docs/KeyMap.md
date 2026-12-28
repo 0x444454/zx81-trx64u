@@ -5,7 +5,7 @@ The mappings are physical key translations; the resulting character or BASIC key
 The original machine has BASIC keywords printed on each key. The FPGA can't magically print on keys (yet ;-), so also use this image as reference:
 
 ![zx81 keyboard](../media/ZX81_keyboard.svg)
-_The ZX81 keyboard (use it for reference)._  
+_The original ZX81 keyboard, UK version (use it for reference)._  
 
 
 **IMPORTANT:** **``C=``** means the Commodore key, and it acts as the ZX81's **``SHIFT``** key.  
