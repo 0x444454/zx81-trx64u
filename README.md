@@ -3,6 +3,9 @@
 An implementation of the Sinclair ZX80 and ZX81 architecture for the **C64 Ultimate** FPGA,
 Derived from the [MiSTer ZX81 core](https://github.com/MiSTer-devel/ZX81_MiSTer), and adapted to [TRX64U-MultiCore](https://github.com/Jondalar/TRX64U-MultiCore).
 
+![screenshot](media/3DMM.png)
+
+
 ## Repository layout
 
 | Location | Contents |
