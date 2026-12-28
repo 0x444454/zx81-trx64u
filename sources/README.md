@@ -6,6 +6,10 @@ Based on the combined MiSTer ZX80/ZX81 machine at commit `9b24af6d924f9032ddd4a7
 
 Target: C64 Ultimate, Artix-7 XC7A50T-FGG484-1, TRX64U MultiCore layer2 contract v2.
 
+## Build
+
+See [BUILD.md](Build.md).
+
 ## Run
 
 Place the .cor and legal ROM images on your TRX64 storage media:
