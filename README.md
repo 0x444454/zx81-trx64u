@@ -49,7 +49,7 @@ ZX80 and ZX81 remember their ROM selections independently; Default means zx80.ro
 Choose "Reset (Hard)" to apply a ROM choice.  
 
 For ZX80, an 8 KB ZX81-compatible upgrade ROM uses ZX81 BASIC, keyboard and tape conventions while retaining ZX80 display/NMI hardware (no SLOW-mode hardware is added).  
-For ZX81, any of the three original Sinclair 8 KiB ROM revisions can be used via the ROM selector (Default is `zx81.rom`).
+For ZX81, any of the three original Sinclair 8 KB ROM revisions can be used via the ROM selector (Default is `zx81.rom`).
 
 **Note:** Some scene demos will display artifacts if not used with a particular ROM revision.
 
