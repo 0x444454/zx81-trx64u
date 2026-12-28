@@ -8,7 +8,7 @@ Target: C64 Ultimate, Artix-7 XC7A50T-FGG484-1, TRX64U MultiCore layer2 contract
 
 ## Build
 
-See [BUILD.md](Build.md).
+See [BUILD.md](BUILD.md).
 
 ## Run
 
