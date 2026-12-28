@@ -31,80 +31,80 @@ Some ZX Graphics symbols are not present in PETSCII, so no remapping has been do
 | Cursor right | CRSR left/right | Sends ZX81 SHIFT + 8. |
 | GRAPHICS | C= + 9 | Toggle graphics mode; press again to leave it. |
 | EDIT | C= + 1 | Native ZX81 SHIFT + 1. |
-| FUNCTION | C= + RETURN | Native ZX81 SHIFT + NEWLINE. |
+| _FUNCTION_ | C= + RETURN | Native ZX81 SHIFT + NEWLINE. |
 
 
 ## BASIC keywords
 
 **C=** means the Commodore key, which acts as ZX81 SHIFT in this core.  
 
-- **Single key:** press it when the ZX81 shows the **K** cursor.  This selectes the white keyboard at the **top** of a key.  
-- **C= + key:** hold C= while pressing the key.  
-- **FUNCTION, then key:** press **C= + RETURN**, release both keys, then press the indicated key. FUNCTION mode lasts for one keypress, and it is used to select the white keyword at the **bottom** of a key.  
+- **Single key:** Press it when the ZX81 shows the **K** cursor.  This selectes the white keyboard at the **top** of a key.  
+- **C= + key:** Hold C= while pressing the key.  
+- **_FUNCTION_, then key:** Press **``C= + RETURN``**, release both keys, then press the indicated key. _FUNCTION_ mode lasts for one keypress, and it is used to select the white keyword at the **bottom** of a key.  
 
 | ZX81 BASIC keyword or function | C64 keys |
 |---|---|
-| `ABS` | FUNCTION, then **G** |
-| `ACS` | FUNCTION, then **S** |
+| `ABS` | _FUNCTION_, then **G** |
+| `ACS` | _FUNCTION_, then **S** |
 | `AND` | **C= + 2** |
-| `ASN` | FUNCTION, then **A** |
-| `AT` | FUNCTION, then **C** |
-| `ATN` | FUNCTION, then **D** |
-| `CHR$` | FUNCTION, then **U** |
+| `ASN` | _FUNCTION_, then **A** |
+| `AT` | _FUNCTION_, then **C** |
+| `ATN` | _FUNCTION_, then **D** |
+| `CHR$` | _FUNCTION_, then **U** |
 | `CLEAR` | **X** |
 | `CLS` | **V** |
-| `CODE` | FUNCTION, then **I** |
+| `CODE` | _FUNCTION_, then **I** |
 | `CONT` | **C** |
 | `COPY` | **Z** |
-| `COS` | FUNCTION, then **W** |
+| `COS` | _FUNCTION_, then **W** |
 | `DIM` | **D** |
-| `EXP` | FUNCTION, then **X** |
+| `EXP` | _FUNCTION_, then **X** |
 | `FAST` | **C= + F** |
 | `FOR` | **F** |
 | `GOSUB` | **H** |
 | `GOTO` | **G** |
 | `IF` | **U** |
-| `INKEY$` | FUNCTION, then **B** |
+| `INKEY$` | _FUNCTION_, then **B** |
 | `INPUT` | **I** |
-| `INT` | FUNCTION, then **R** |
-| `LEN` | FUNCTION, then **K** |
+| `INT` | _FUNCTION_, then **R** |
+| `LEN` | _FUNCTION_, then **K** |
 | `LET` | **L** |
 | `LIST` | **K** |
 | `LLIST` | **C= + G** |
-| `LN` | FUNCTION, then **Z** |
+| `LN` | _FUNCTION_, then **Z** |
 | `LOAD` | **J** |
 | `LPRINT` | **C= + S** |
 | `NEW` | **A** |
 | `NEXT` | **N** |
-| `NOT` | FUNCTION, then **N** |
+| `NOT` | _FUNCTION_, then **N** |
 | `OR` | **C= + W** |
 | `PAUSE` | **M** |
-| `PEEK` | FUNCTION, then **O** |
-| `PI` / `π` | FUNCTION, then **M** |
+| `PEEK` | _FUNCTION_, then **O** |
+| `PI` / `π` | _FUNCTION_, then **M** |
 | `PLOT` | **Q** |
 | `POKE` | **O** |
 | `PRINT` | **P** |
 | `RAND` | **T** |
 | `REM` | **E** |
 | `RETURN` | **Y** |
-| `RND` | FUNCTION, then **T** |
+| `RND` | _FUNCTION_, then **T** |
 | `RUN` | **R** |
 | `SAVE` | **S** |
 | `SCROLL` | **B** |
-| `SGN` | FUNCTION, then **F** |
-| `SIN` | FUNCTION, then **Q** |
+| `SGN` | _FUNCTION_, then **F** |
+| `SIN` | _FUNCTION_, then **Q** |
 | `SLOW` | **C= + D** |
-| `SQR` | FUNCTION, then **H** |
+| `SQR` | _FUNCTION_, then **H** |
 | `STEP` | **C= + E** |
 | `STOP` | **C= + A** |
-| `STR$` | FUNCTION, then **Y** |
-| `TAB` | FUNCTION, then **P** |
-| `TAN` | FUNCTION, then **E** |
+| `STR$` | _FUNCTION_, then **Y** |
+| `TAB` | _FUNCTION_, then **P** |
+| `TAN` | _FUNCTION_, then **E** |
 | `THEN` | **C= + 3** |
 | `TO` | **C= + 4** |
 | `UNPLOT` | **W** |
-| `USR` | FUNCTION, then **L** |
-| `VAL` | FUNCTION, then **J** |
+| `USR` | _FUNCTION_, then **L** |
+| `VAL` | _FUNCTION_, then **J** |
 
 Example: to enter `PRINT` at a **K** cursor, press **P**. To enter `SIN`, press and release **C= + RETURN**, then press **Q**.  
 
