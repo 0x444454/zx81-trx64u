@@ -74,6 +74,3 @@ applicable notices and license texts are described in
 
 This is an independent community port, without an endorsement claim by the
 upstream authors. Applicable warranty disclaimers remain in the license texts.
-
-
-[Licensing](LICENSING.md) · [Provenance](PROVENANCE.md) · [Changelog](CHANGELOG.md)
