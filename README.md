@@ -53,6 +53,11 @@ For ZX81, any of the three original Sinclair 8 KiB ROM revisions can be used via
 
 **Note:** Some scene demos will display artifacts if not used with a particular ROM revision.
 
+## Keyboard mapping
+
+ZX80/ZX81 has less keys than the C64, and some symbols are actually missing (e.g. the exclamation mark) !  
+Make sure you check the [keyboard translation map](docs/KeyMap.md).  
+
 ## Build from sources
 
 See [sources](sources/README.md). 
